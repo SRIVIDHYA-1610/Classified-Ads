@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Experiment 8: Classified Ads Platform (MERN)
 
 This project scaffolds a MERN app (separate frontend and backend) for a classified ads platform with:
@@ -66,3 +67,6 @@ Socket.io (namespace `/chat`):
 
 - For production or DB demo, set `USE_MEMORY_DB=false` and provide `MONGO_URI`.
 - This is a teaching scaffold; security/hardening and full validations are simplified.
+=======
+# Classified-Ads
+>>>>>>> 06b5cc840ee76ac49bba6395a61ded97aae5e7bb
